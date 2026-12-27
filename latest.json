@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "WT9932P4X-USB-NATIVE",
-  "build": 1798328635,
-  "id": "d342cda3",
-  "size": 1501440,
-  "sha256": "ad831ded3c3bdce6f04066455e85da996afc64074d01cdef5bb002989bfe8265",
-  "signature": "9fa69d99fe295f0dc107b092d90ef32b9ee094d55b98fa0402f34010a90011da1aacb07ab1b64aec2a8fa09f863f42ca554dddba14b272acabefffe9a56e1ec9"
+  "build": 1798329762,
+  "id": "5c117c06",
+  "size": 1507264,
+  "sha256": "72b859367d8bfb127ecc772ce7f07476a523bad11103d37931d8a27d176e64f4",
+  "signature": "e6f0a4ad3a3cda745f2326b89a9a512af4a450f275ddaafecb481ab690742454070272aee097b8818244ad2a40eebcc0162f428c20e23be241c29cb46e27c600"
 }
